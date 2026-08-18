@@ -1,0 +1,64 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "I-Ching",
+			"path": "../I-Ching"
+		},
+		{
+			"name": "liubocheng.github.io",
+			"path": "../liubocheng.github.io"
+		},
+		{
+			"name": "liubocheng",
+			"path": "../liubocheng"
+		},
+		{
+			"name": "snake-game",
+			"path": "../snake-game"
+		},
+		{
+			"name": "stock-analytics",
+			"path": "../stock-analytics"
+		},
+		{
+			"name": "pay-analytics",
+			"path": "../pay-analytics"
+		},
+		{
+			"name": "ecom-analysis",
+			"path": "../ecom-analysis"
+		},
+		{
+			"name": "reference",
+			"path": "../reference"
+		},
+		{
+			"name": "my-bookshelf",
+			"path": "../my-bookshelf"
+		},
+		{
+			"name": "desktop-tutorial",
+			"path": "../desktop-tutorial"
+		},
+		{
+			"name": "cheatsheet",
+			"path": "../cheatsheet"
+		},
+		{
+			"name": "examples",
+			"path": "../examples"
+		},
+		{
+			"name": "vscode",
+			"path": "../vscode"
+		},
+		{
+			"name": "OnJava8",
+			"path": "../OnJava8"
+		}
+	],
+	"settings": {}
+}
